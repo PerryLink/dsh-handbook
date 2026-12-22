@@ -70,6 +70,36 @@ But the official docs focus on architecture — **the beginner path is missing**
 | ⚡ **Tuning for speed** | Reasoning-effort strategy + cache-hit deep dive (measured ~97%) |
 | 📚 **Looking for cases** | 5 real complex cases (with timing / artifacts / verification) |
 
+## 🌟 Thanks & Community
+
+First, thank you to everyone who starred, replied, or contributed—this handbook isn't a solo project; it grew together with the dsh community.
+
+Within two days of release, we were fortunate to receive this feedback:
+
+- ⭐ **280+ Stars**—far beyond expectations for a newly published guide; thank you for the support
+- 💬 **195 replies on the official repo**—we keep debugging, troubleshooting, and sharing in [Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions)
+- 🧠 **Most of the 39 FAQ items come from real questions**—whatever the community asks, we distill into the guide (#380/#817/#1052…)
+- 📦 Submitted an inclusion PR to [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ([#33](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/33), pending merge), and submitted a self-nomination to Ruan Yifeng's Weekly
+- 🤝 Cross-linked with 30+ community projects (`dsh-usage` / `dsh-sgme` / `AgentSoul` / `dsh-vault` / `egress-guard` / `agentmemory`…)
+
+> Content is continuously updated from Discussions ([feedback pipeline](./docs/research/feedback-pipeline.md), 19 tracked items). If you find it helpful, a Star is the biggest support.
+
+## 🔭 Ecosystem Observation (Ch. 15 · Panorama Report)
+
+> Cross-validating a quantitative inventory of **1,804 plugin repositories** × qualitative observations across **780 discussion posts** yields 5 key findings:
+
+| Finding | In one line |
+|---|---|
+| 🪟 **Windows is the #1 pain point** | Chinese paths (15+ posts with the same root cause) / koffi / ports / subprocesses—confirmed by both data and discussions |
+| 🧩 **"Official didn't build it, community did"** | Desktop shells 140+ / TUI / memory 77 / vision 132—healthy complementarity |
+| 🛡️ **Active security audits, scarce tooling** | Only 9 plugins in the sandbox category—a clear **supply gap** |
+| 🐛 **Serialization bug family** | unknown tool / reasoning omission / run_code drop—the main rc-stage battleground |
+| 💰 **Cost transparency is a must-have** | Measured 97% cache hit rate + rapid growth of cost-tracking tools |
+
+**6 capability gaps** (top priorities for official support): vision channel · memory seam · desktop TUI protocol · eval loop · first-class Windows support · plugin registry
+
+> Full report (including recommendations for developers, evaluators, and observers): [Ch. 15](./docs/15-ecosystem-report.md)
+
 ## 📚 Table of Contents (Zero → One)
 
 ### 🟢 Stage 1 · Understand & Onboard
