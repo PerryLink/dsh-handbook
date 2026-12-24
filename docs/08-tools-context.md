@@ -101,7 +101,7 @@ dsh 的上下文机制：
 ## 8.4 长对话：compaction（压缩）
 
 长对话会撑爆上下文。dsh 的 `compaction` 插件（如 `compaction-basic`）负责：
-- 检测上下文溢出（`agent/request-error` 的 `CONTEXT_WINDOW_EXCEEDED`）
+- 检测上下文溢出（0.3.x 为 `agent/request-error`，0.4.0+ 改为 `agent/request-finish` 中的 `CONTEXT_WINDOW_EXCEEDED`）
 - 压缩历史（模型无关的修剪 + 可选摘要）
 - 失败时路由到"溢出代理"（overflow agent）
 

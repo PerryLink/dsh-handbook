@@ -69,7 +69,7 @@ dsh's context mechanism:
 ## 8.4 Long Conversations: Compaction
 
 Long conversations blow up the context window. dsh's `compaction` plugins (e.g. `compaction-basic`) handle:
-- Detecting context overflow (`CONTEXT_WINDOW_EXCEEDED` via `agent/request-error`)
+- Detecting context overflow (`CONTEXT_WINDOW_EXCEEDED` via `agent/request-error` on 0.3.x, replaced by `agent/request-finish` in 0.4.0+)
 - Compressing history (model-agnostic pruning + optional summarization)
 - Routing to an "overflow agent" on failure
 

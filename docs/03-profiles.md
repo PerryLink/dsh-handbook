@@ -134,7 +134,7 @@ dsh web   # 重启后生效
 | 扩展点 | 位置 | 用途 |
 |---|---|---|
 | `agent/request` waterfall | `agent-loop` | **每次模型请求前改配置**（provider/model/reasoningEffort/tools）——提速插件示例用这个 |
-| `agent/request-error` | `agent-loop` | 请求失败时干预（官方 compaction 插件用这个做上下文溢出恢复） |
+| `agent/request-error`（0.4.0+ 改为 `agent/request-finish`） | `agent-loop` | 请求失败/结束时干预（官方 compaction 插件用这个做上下文溢出恢复；跨 0.3/0.4 插件建议双线监听） |
 | `conversationEvents.register` | client runtime | 订阅/注入对话事件（tool/call、turn/start 等） |
 | `ctx.slots.inject` | client ui-slots | 在界面槽位注入 UI（如 turnTail 显示产物文件行） |
 | `settings` 服务 | dsh-settings | 注册用户可配置的命名空间（设置页自动渲染） |
